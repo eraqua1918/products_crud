@@ -1,0 +1,80 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "passwordHash": "$2a$10$I4RaU.tZLDjgDOyfz4qzrOECLtDRqo7yaPGVrHRLdTOf02zN6kz8a"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Electronics"
+    },
+    {
+      "id": 2,
+      "name": "Books"
+    },
+    {
+      "id": 3,
+      "name": "Home & Kitchen"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Headphones",
+      "description": "Over-ear, 30-hour battery.",
+      "price": 89.89,
+      "stock": 24,
+      "categoryId": 1,
+      "image": null,
+      "createdAt": "2026-12-14T15:52:19.116Z",
+      "updatedAt": "2026-12-14T15:55:51.931Z"
+    },
+    {
+      "id": 2,
+      "name": "Mechanical Keyboard",
+      "description": "Hot-swappable switches, USB-C.",
+      "price": 119.11,
+      "stock": 12,
+      "categoryId": 1,
+      "image": null,
+      "createdAt": "2026-12-14T15:52:19.116Z",
+      "updatedAt": "2026-12-14T15:54:10.979Z"
+    },
+    {
+      "id": 3,
+      "name": "The Pragmatic Programmer",
+      "description": "Classic software craftsmanship.",
+      "price": 39.39,
+      "stock": 40,
+      "categoryId": 2,
+      "image": null,
+      "createdAt": "2026-12-14T15:52:19.116Z",
+      "updatedAt": "2026-12-14T15:54:04.523Z"
+    },
+    {
+      "id": 4,
+      "name": "Cast Iron Skillet",
+      "description": "26 cm, pre-seasoned.",
+      "price": 34.34,
+      "stock": 18,
+      "categoryId": 3,
+      "image": null,
+      "createdAt": "2026-12-14T15:52:19.116Z",
+      "updatedAt": "2026-12-14T15:53:56.633Z"
+    },
+    {
+      "id": 5,
+      "name": "whatever1",
+      "description": "whatever description",
+      "price": 1.01,
+      "stock": 11,
+      "categoryId": 2,
+      "image": "/uploads/36f78c3dd7792c3888c0a7d3f81c6ced.jpg",
+      "createdAt": "2026-12-14T15:55:00.382Z",
+      "updatedAt": "2026-12-14T15:55:00.382Z"
+    }
+  ]
+}
